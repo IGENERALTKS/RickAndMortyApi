@@ -1,0 +1,9 @@
+.nomezinhos{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    border-radius: 10px;
+}
+.card{
+ color: black;
+}

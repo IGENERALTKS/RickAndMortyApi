@@ -1,0 +1,27 @@
+.logo{
+    width: 40%;
+    animation: fromTop 500ms ease-in-out;
+}
+.wrapCards{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+
+
+}
+@keyframes fromTop{
+    0%{
+        transform: translateY(-100px);
+    }
+    100%{
+        transform: translateX(0);
+    }
+
+}
+@media (width <=1000px){
+    .logo{
+        width: 80%;
+    }
+}
